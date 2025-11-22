@@ -1,4 +1,4 @@
-import Sheet from "./components/Sheet"
+import Sheet from "./components/canvas/Sheet"
 
 function App() {
   return (
