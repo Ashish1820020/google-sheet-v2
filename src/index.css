@@ -3,16 +3,3 @@
   padding: 0;
   box-sizing: border-box;
 }
-
-.canvasContainer {
-  width: 100vw;
-  height: 100vh;
-  overflow: auto;
-}
-
-.canvas {
-  height: 100%;
-  width: 100%;
-  border: 1px solid #ccc;
-  display: block;
-}
